@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jade's Beauty</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<!-- Formspree for functional contact form -->
+</head>
+<body class="bg-pink-50 text-brown-800 font-sans">
+
+<!-- Navbar -->
+<header class="bg-pink-100/90 backdrop-blur sticky top-0 z-50 border-b border-brown-200">
+  <div class="max-w-6xl mx-auto flex justify-between items-center p-4">
+    <a href="#hero" class="flex items-center gap-2">
+      <div class="h-8 w-8 rounded-full bg-pink-300 ring-2 ring-pink-400"></div>
+      <div class="flex flex-col leading-tight">
+        <span class="font-semibold text-lg">Jade's Beauty</span>
+        <span class="text-xs uppercase tracking-widest text-brown-500">Nails • Hair</span>
+      </div>
+    </a>
+    <nav class="space-x-4 hidden md:flex">
+      <a href="#hero" class="hover:underline">Home</a>
+      <a href="#about" class="hover:underline">About</a>
+      <a href="#services" class="hover:underline">Services</a>
+      <a href="#gallery" class="hover:underline">Gallery</a>
+      <a href="#contact" class="hover:underline">Contact</a>
+      <a href="https://instagram.com/beauty_jadesbeauty" target="_blank"><img src="https://img.icons8.com/ios-filled/24/000000/instagram-new.png" alt="Instagram" class="inline-block"/></a>
+    </nav>
+  </div>
+</header>
+
+<!-- Hero -->
+<section id="hero" class="py-20 bg-gradient-to-br from-pink-100 via-white to-pink-50 text-center">
+  <h1 class="text-4xl md:text-5xl font-bold">Where Elegance Meets Glamour</h1>
+  <p class="mt-4 text-brown-700 text-lg">Nails & Hair by <span class="font-medium">Jade’s Beauty</span>. Neutral palettes, glam finishes, and effortless confidence—crafted just for you.</p>
+  <p class="mt-2 font-semibold">We Speak English & Spanish / Hablamos Español</p>
+  <div class="mt-6 flex justify-center gap-4">
+    <a href="#services" class="px-5 py-3 bg-brown-900 text-white rounded-2xl hover:bg-brown-800">View Services</a>
+    <a href="#contact" class="px-5 py-3 border border-brown-300 rounded-2xl hover:bg-pink-100">Book Appointment</a>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about" class="py-16 max-w-6xl mx-auto px-4">
+  <h2 class="text-3xl font-semibold">About Jade</h2>
+  <p class="mt-4 text-brown-700 leading-relaxed">Hi, my name is Jade. I have been in the beauty industry for over 13 years. Becoming a nail technician has been more than a career—it’s my passion. I see every set of nails as a canvas, and every client as a chance to create art. My mission is to provide not only beautiful results, but also a relaxing and uplifting experience for each person who sits in my chair.</p>
+  <p class="mt-4 text-brown-700 leading-relaxed font-semibold">Sobre Jade (Español)</p>
+  <p class="text-brown-700 leading-relaxed">Mi nombre es Jade y tengo más de 13 años de experiencia en la industria de la belleza. Ser técnica de uñas es mucho más que una profesión para mí: es mi pasión. Considero que cada juego de uñas es un lienzo y cada cliente una oportunidad para crear arte. Mi misión es brindar no solo resultados hermosos, sino también una experiencia relajante y positiva para cada persona que confía en mi trabajo.</p>
+</section>
+
+<!-- Services -->
+<section id="services" class="py-16 max-w-6xl mx-auto px-4">
+  <h2 class="text-3xl font-semibold">Services & Pricing</h2>
+  <p class="mt-2 text-brown-600">Transparent, organized pricing for nails and pedicures. For hair services, please contact us directly.</p>
+
+  <div class="mt-8 grid md:grid-cols-2 gap-6">
+    <!-- Acrylic & Manicure -->
+    <div class="bg-pink-50 rounded-3xl p-6 ring-1 ring-brown-200 shadow-sm">
+      <h3 class="text-xl font-semibold mb-4">Acrylic & Manicure</h3>
+      <ul class="divide-y divide-brown-200">
+        <li class="py-2 flex justify-between"><span>Overlay</span><span>$35</span></li>
+        <li class="py-2 flex justify-between"><span>Small</span><span>$45</span></li>
+        <li class="py-2 flex justify-between"><span>Medium</span><span>$50</span></li>
+        <li class="py-2 flex justify-between"><span>Large</span><span>$55</span></li>
+        <li class="py-2 flex justify-between"><span>X-Large</span><span>$60</span></li>
+        <li class="py-2 flex justify-between"><span>XX-Large</span><span>$65</span></li>
+        <li class="py-2 flex justify-between"><span>Builder Gel</span><span>$35</span></li>
+        <li class="py-2 flex justify-between"><span>Deep Powder</span><span>$45</span></li>
+        <li class="py-2 flex justify-between"><span>Basic Manicure</span><span>$25</span></li>
+        <li class="py-2 flex justify-between"><span>Gel Manicure</span><span>$40</span></li>
+        <li class="py-2 flex justify-between"><span>Men's Manicure</span><span>$25</span></li>
+      </ul>
+    </div>
+
+    <!-- Pedicure & Add-ons -->
+    <div class="bg-pink-50 rounded-3xl p-6 ring-1 ring-brown-200 shadow-sm">
+      <h3 class="text-xl font-semibold mb-4">Pedicure & Add-Ons</h3>
+      <ul class="divide-y divide-brown-200">
+        <li class="py-2 flex justify-between"><span>Regular Pedicure</span><span>$35</span></li>
+        <li class="py-2 flex justify-between"><span>Gel Pedicure</span><span>$45</span></li>
+        <li class="py-2 flex justify-between"><span>Full Set Pedi</span><span>$50</span></li>
+        <li class="py-2 flex justify-between"><span>Parafina</span><span>$10+</span></li>
+        <li class="py-2 flex justify-between"><span>Feet Mask</span><span>$10+</span></li>
+        <li class="py-2 flex justify-between"><span>Pedi Spa</span><span>$10+</span></li>
+      </ul>
+      <h4 class="mt-4 font-semibold text-lg">Add-Ons</h4>
+      <ul class="divide-y divide-brown-200">
+        <li class="py-2 flex justify-between"><span>Soak Off</span><span>$10</span></li>
+        <li class="py-2 flex justify-between"><span>Full French Tip</span><span>$15-$2 per nail</span></li>
+        <li class="py-2 flex justify-between"><span>Simple Nail Art</span><span>$1-$2 per nail</span></li>
+        <li class="py-2 flex justify-between"><span>Ombre Full Set</span><span>$20-$2 per nail</span></li>
+        <li class="py-2 flex justify-between"><span>Encapsulated Nail</span><span>$2-$3</span></li>
+        <li class="py-2 flex justify-between"><span>Glitter Nails</span><span>$1 per nail</span></li>
+        <li class="py-2 flex justify-between"><span>Chrome</span><span>$20-$2 per nail</span></li>
+        <li class="py-2 flex justify-between"><span>3D Flowers</span><span>$2-$3 per nail</span></li>
+        <li class="py-2 flex justify-between"><span>Gems</span><span>3 gems for $1</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Hair Services -->
+  <div class="mt-8 bg-pink-50 rounded-3xl p-6 ring-1 ring-brown-200 shadow-sm">
+    <h3 class="text-xl font-semibold mb-4">Hair Services</h3>
+    <ul class="space-y-2 text-sm">
+      <li>Dominican Blowouts — <span class="text-brown-500">Contact for pricing</span></li>
+      <li>Haircuts — <span class="text-brown-500">Contact for pricing</span></li>
+      <li>Hairstyling — <span class="text-brown-500">Contact for pricing</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- Payment Methods -->
+<section id="payments" class="py-12 max-w-6xl mx-auto px-4">
+  <h2 class="text-2xl font-semibold mb-4">Payment Methods</h2>
+  <div class="flex gap-6 items-center">
+    <img src="https://img.icons8.com/ios-filled/40/000000/credit-card.png" alt="Cards" />
+    <img src="https://img.icons8.com/ios-filled/40/000000/apple-pay.png" alt="Apple Pay" />
+    <img src="https://img.icons8.com/ios-filled/40/000000/cash-app.png" alt="Cash App" />
+    <img src="https://img.icons8.com/ios-filled/40/000000/zelle.png" alt="Zelle" />
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="py-16 max-w-6xl mx-auto px-4">
+  <h2 class="text-3xl font-semibold">Contact & Booking</h2>
+  <p class="mt-2 text-brown-600">Call, email, or DM us to schedule your appointment. We speak English & Spanish.</p>
+
+  <div class="mt-8 grid md:grid-cols-2 gap-8">
+    <div class="bg-pink-50 rounded-3xl p-6 ring-1 ring-brown-200 shadow-sm">
+      <h3 class="font-semibold">Reach Us</h3>
+      <p class="mt-2">Phone: <a href="tel:2038059236" class="underline">203‑805‑9236</a></p>
+      <p>Email: <a href="mailto:Jadesbeauty19@gmail.com" class="underline">Jadesbeauty19@gmail.com</a></p>
+      <p>Instagram: <a href="https://instagram.com/beauty_jadesbeauty" class="underline" target="_blank">@beauty_jadesbeauty</a></p>
+    </div>
+
+    <div class="bg-pink-50 rounded-3xl p-6 ring-1 ring-brown-200 shadow-sm">
+      <h3 class="font-semibold">Quick Message</h3>
+      <form action="https://formspree.io/f/mwkjklkj" method="POST" class="mt-4 space-y-3">
+        <input name="name" class="w-full border border-brown-300 rounded-xl px-3 py-2" placeholder="Your name" required />
+        <input name="email" type="email" class="w-full border border-brown-300 rounded-xl px-3 py-2" placeholder="Email or phone" required />
+        <textarea name="message" class="w-full border border-brown-300 rounded-xl px-3 py-2" rows="4" placeholder="Tell us what you’d like (service, date/time)" required></textarea>
+        <button type="submit" class="px-4 py-2 bg-brown-900 text-white rounded-xl hover:bg-brown-800">Send Request</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-pink-100 border-t border-brown-200 py-6">
+  <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-brown-600">
+    <p>© 2025 Jade's Beauty. All rights reserved.</p>
+    <div class="flex gap-4 items-center">
+      <a href="#services" class="hover:underline">Services</a>
+      <a href="#contact" class="hover:underline">Contact</a>
+      <a href="https://instagram.com/beauty_jadesbeauty" class="hover:underline" target="_blank"><img src="https://img.icons8.com/ios-filled/24/000000/instagram-new.png" alt="Instagram" class="inline-block"/></a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
